@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin: 0;
+            padding: 20rem;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .kutu{
+            width: 300px;
+            height: 150px;
+            background-color: #f0f0f0;
+            padding: 10px;
+            border: 2px solid #333;
+            margin-bottom: 40px;
+        }
+
+        .kutu-baslık{
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+
+        .ornek{
+            width: 100px;
+            height: 30px;
+            color: white;
+            text-align: center;
+            line-height: 30px;
+            border-radius: 4px;
+        }
+
+        .static{
+            position:static;
+            background-color: #555;
+        }
+
+        .relative{
+            position: relative;
+            background-color: #4f46e5;
+            top: 10px;
+            left: 50px;
+        }
+
+        .absolute{
+            background-color: #f97316;
+            position: absolute;
+            top: 0px;
+            right: 0px;
+        }
+
+        .absolute-container{
+            position: relative;
+        }
+
+        .fixed{
+            background-color: #10b981;
+            position: fixed;
+            bottom: 10px;
+            right: 10px;
+        }
+
+        .sticky-alan{
+            height: 200px;
+            overflow-y: scroll;
+            border: 2px solid #aaa;
+            padding: 10px;
+        }
+
+        .stick{
+            background-color: #ec4899;
+            position: sticky;
+            top: 10px;
+        }
+
+        .icerik{
+            height: 300px;
+        }
+    </style>
+</head>
+<body>
+    <div class="kutu">
+        <div class="ornek relative">Relative</div>
+    </div>
+
+    <div class="kutu absolute-container">
+        <div class="kutu-baslık">Absolute</div>
+        <p>üstteki relative kutuya göre konumlanır</p>
+        <div class="ornek absolute">Absolute</div>
+    </div>
+
+    <div class="kutu absolute-container">
+        <div class="kutu-baslık">Absolute</div>
+        <p>ekran sabitlenir,scroll ile hareket etmez</p>
+        <div class="ornek fixed">Fixed</div>
+    </div>
+
+    <div class="kutu">
+        <div class="kutu-baslık">Sticky</div>
+        <p>aşşağa kaydırılınca yukarı yapışır</p>
+        <div class="sticky-alan">
+            <div class="ornek sticky">Sticky</div>
+            <div class="icerik">
+              <p class="sticky">Scroll yapmayı dene</p>
+              <p>Sticky kutu en üstte yapışıp kalacak</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html> 
